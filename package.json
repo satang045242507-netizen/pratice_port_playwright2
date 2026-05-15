@@ -1,0 +1,24 @@
+{
+  "name": "pratice_port_playwright2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satang045242507-netizen/pratice_port_playwright2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/satang045242507-netizen/pratice_port_playwright2/issues"
+  },
+  "homepage": "https://github.com/satang045242507-netizen/pratice_port_playwright2#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
